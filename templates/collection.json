@@ -319,6 +319,7 @@
                 "text_mpXmV7": {
                   "type": "text",
                   "name": "t:names.text",
+                  "disabled": true,
                   "settings": {
                     "text": "<p><strong>Une affiche achetée = une offerte !</strong></p>",
                     "width": "fit-content",
