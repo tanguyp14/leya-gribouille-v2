@@ -105,8 +105,9 @@
       "name": "t:names.hero",
       "settings": {
         "media_type_1": "image",
-        "image_1": "shopify://shop_images/BANNIERE_LEYA_GRIBOUILLE_blackfriday_1.webp",
+        "image_1": "shopify://shop_images/BANNIERE_LEYA_GRIBOUILLE_BOTANICAL_COLLECTION_4.webp",
         "media_type_2": "image",
+        "image_2": "shopify://shop_images/BANNIEREMOBILE_LEYA_GRIBOUILLE_BOTANICAL_COLLECTION.jpg",
         "stack_media_on_mobile": false,
         "custom_mobile_media": true,
         "media_type_1_mobile": "image",
