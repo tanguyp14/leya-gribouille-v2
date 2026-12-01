@@ -143,7 +143,7 @@
         "text_HGUxHU": {
           "type": "text",
           "settings": {
-            "text": "<p><em>BLACK FRIDAY ! &nbsp; &nbsp;</em> une affiche achetée = <strong>une offerte</strong></p>",
+            "text": "<p><em>Joyeux Noël ! &nbsp;</em><strong>Il est temps de faire vos cadeaux&nbsp;</strong></p>",
             "width": "fit-content",
             "max_width": "normal",
             "alignment": "left",
