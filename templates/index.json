@@ -366,6 +366,7 @@
                 "text_yrgpiW": {
                   "type": "text",
                   "name": "t:names.text",
+                  "disabled": true,
                   "settings": {
                     "text": "<p><strong>Une affiche achetée = une offerte !</strong></p>",
                     "width": "fit-content",
@@ -653,6 +654,7 @@
                 "text_BWgyn6": {
                   "type": "text",
                   "name": "t:names.text",
+                  "disabled": true,
                   "settings": {
                     "text": "<p><strong>-20% sur le 2ème !</strong></p>",
                     "width": "fit-content",
