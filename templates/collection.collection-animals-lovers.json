@@ -41,6 +41,7 @@
       "block_order": [
         "text_EgL8KB"
       ],
+      "disabled": true,
       "name": "t:names.marquee_section",
       "settings": {
         "movement_direction": "normal",
@@ -386,6 +387,7 @@
             "text_t6hKML": {
               "type": "text",
               "name": "t:names.text",
+              "disabled": true,
               "settings": {
                 "text": "<p><strong>-20% sur le 2ème t-shirt</strong></p>",
                 "width": "fit-content",
@@ -614,6 +616,7 @@
                 "text_wiiaWV": {
                   "type": "text",
                   "name": "t:names.text",
+                  "disabled": true,
                   "settings": {
                     "text": "<p><strong>Une 30x40 cm achetée = une offerte !</strong></p>",
                     "width": "fit-content",
