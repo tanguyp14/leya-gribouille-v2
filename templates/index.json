@@ -184,8 +184,8 @@
           "type": "button",
           "name": "t:names.button",
           "settings": {
-            "label": "Découvrir les nouveautés",
-            "link": "shopify://collections/nouveautes",
+            "label": "Découvrir la collection",
+            "link": "shopify://collections/animals-lovers",
             "open_in_new_tab": false,
             "style_class": "button",
             "width": "fit-content",
